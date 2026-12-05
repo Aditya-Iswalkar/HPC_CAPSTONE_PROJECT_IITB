@@ -1,0 +1,2 @@
+run_id,epoch,precision,thread_count,seed,batch_size,learning_rate,momentum,weight_decay,training_loss,training_accuracy_percent,training_time_seconds,training_images_per_second,validation_loss,validation_accuracy_percent
+92101855,1,FP32,4,42,128,0.1,0.9,0.0005,1.8285365411546495,35.04666666666667,629.5962028329959,71.47438278298593,1.4203964881896973,47.86

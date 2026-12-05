@@ -1,0 +1,245 @@
+{
+  "run_id": "aligned_amp_fp16_20261204_040526_869de5f4",
+  "experiment": "B_GPU_AMP_FP16",
+  "smoke_test": false,
+  "cpu_smoke_override": null,
+  "max_steps_per_epoch": null,
+  "started": "2026-12-04T04:05:35",
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "cuda_available": true,
+  "cuda_version": "13.0",
+  "cudnn_version": 92801,
+  "torch_version": "2.14.1+cu130",
+  "torchvision_version": "0.29.1+cu130",
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_model": "x86_64",
+  "logical_cpus": 2,
+  "torch_intra_op_threads": 1,
+  "torch_inter_op_threads": 1,
+  "precision": "AMP_FP16",
+  "autocast_enabled": true,
+  "autocast_dtype": "torch.float16",
+  "grad_scaler_enabled": true,
+  "grad_scaler_init_scale": 65536.0,
+  "eval_precision": "same autocast as training",
+  "tf32_allowed": false,
+  "cudnn_benchmark": true,
+  "model": "torchvision resnet18(weights=None), conv1 3x3 s1 p1 no bias, maxpool=Identity, fc 512->10",
+  "trainable_parameters": 11173962,
+  "train_images": 45000,
+  "val_images": 5000,
+  "test_images": 10000,
+  "split": {
+    "dataset": "CIFAR-10 official training partition (50,000 images)",
+    "method": "torch.utils.data.random_split",
+    "generator": "torch.Generator().manual_seed(42)",
+    "train_size": 45000,
+    "val_size": 5000,
+    "torch_version": "2.14.1+cu130",
+    "train_sha256": "638ea89a3bb385a2976e8370ce19e66ffb3e3419257ccd6b7524f28bb8a7bad3",
+    "val_sha256": "5c20d78c23d5e10fe2c8ee0cac30eeca994bbde1668b7168b59316536480de3a",
+    "first_10_train_indices": [
+      37542,
+      44491,
+      216,
+      43688,
+      41558,
+      32245,
+      27206,
+      10863,
+      2190,
+      31849
+    ],
+    "first_10_val_indices": [
+      17408,
+      40845,
+      3378,
+      22188,
+      44921,
+      7244,
+      20029,
+      4500,
+      35562,
+      29107
+    ],
+    "note": "Reproduced with the same procedure and seed as the CPU run. The CPU run did not save its indices, so exact membership has not been independently verified against it.",
+    "verified_against_saved_file": "../results/aligned_cpu_comparison/split_indices/cifar10_train45000_val5000_seed42.json"
+  },
+  "split_indices_file": "../results/aligned_cpu_comparison/split_indices/cifar10_train45000_val5000_seed42.json",
+  "train_shuffle": "separate torch.Generator().manual_seed(42)",
+  "normalize_mean": [
+    0.4914,
+    0.4822,
+    0.4465
+  ],
+  "normalize_std": [
+    0.247,
+    0.2435,
+    0.2616
+  ],
+  "augmentation": null,
+  "batch_size": 128,
+  "epochs": 10,
+  "optimizer": "SGD",
+  "learning_rate": 0.1,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "loss": "CrossEntropyLoss",
+  "lr_scheduler": null,
+  "grad_clipping": null,
+  "grad_accumulation": null,
+  "seed": 42,
+  "num_workers": 2,
+  "pin_memory": true,
+  "non_blocking": true,
+  "persistent_workers": false,
+  "warmup": {
+    "synthetic_steps": 20,
+    "batch_sizes": [
+      128,
+      72,
+      16,
+      8
+    ],
+    "time_s": 6.718,
+    "weights_restored_bit_identical": true,
+    "optimizer_and_scaler_recreated": true,
+    "timed": false
+  },
+  "timing": "cuda.synchronize -> perf_counter start -> train DataLoader loop (H2D copy, forward, loss, backward, step) -> cuda.synchronize -> stop; validation, checkpointing and test are outside the timer",
+  "checkpoint_rule": "save only when val_loss < best_val_loss (strict)",
+  "outputs": {
+    "epoch_csv": "../results/aligned_cpu_comparison/training_logs/aligned_amp_fp16_20261204_040526_869de5f4_epochs.csv",
+    "test_csv": "../results/aligned_cpu_comparison/test_evaluations/aligned_amp_fp16_20261204_040526_869de5f4_test.csv",
+    "checkpoint": "../results/aligned_cpu_comparison/checkpoints/aligned_amp_fp16_20261204_040526_869de5f4_best.pth"
+  },
+  "summary": {
+    "total_train_time_s": 176.39384613400034,
+    "mean_epoch_train_time_s": 17.639384613400033,
+    "mean_train_throughput_img_s": 2551.682306994837,
+    "peak_mem_allocated_mb": 442.91,
+    "peak_mem_reserved_mb": 558.0,
+    "best_epoch": 6,
+    "best_val_loss": 0.6139174816131592,
+    "best_val_acc_pct": 78.62,
+    "test_loss": 0.6300449774742127,
+    "test_acc_pct": 78.5,
+    "test_correct": 7850,
+    "test_images": 10000,
+    "test_eval_time_s": 3.231621754999651,
+    "test_throughput_img_s": 3094.421549962947,
+    "events": [
+      [
+        "train",
+        1
+      ],
+      [
+        "val",
+        1
+      ],
+      [
+        "checkpoint",
+        1
+      ],
+      [
+        "train",
+        2
+      ],
+      [
+        "val",
+        2
+      ],
+      [
+        "checkpoint",
+        2
+      ],
+      [
+        "train",
+        3
+      ],
+      [
+        "val",
+        3
+      ],
+      [
+        "checkpoint",
+        3
+      ],
+      [
+        "train",
+        4
+      ],
+      [
+        "val",
+        4
+      ],
+      [
+        "checkpoint",
+        4
+      ],
+      [
+        "train",
+        5
+      ],
+      [
+        "val",
+        5
+      ],
+      [
+        "checkpoint",
+        5
+      ],
+      [
+        "train",
+        6
+      ],
+      [
+        "val",
+        6
+      ],
+      [
+        "checkpoint",
+        6
+      ],
+      [
+        "train",
+        7
+      ],
+      [
+        "val",
+        7
+      ],
+      [
+        "train",
+        8
+      ],
+      [
+        "val",
+        8
+      ],
+      [
+        "train",
+        9
+      ],
+      [
+        "val",
+        9
+      ],
+      [
+        "train",
+        10
+      ],
+      [
+        "val",
+        10
+      ],
+      [
+        "test",
+        6
+      ]
+    ],
+    "finished": "2026-12-04T04:08:50"
+  }
+}

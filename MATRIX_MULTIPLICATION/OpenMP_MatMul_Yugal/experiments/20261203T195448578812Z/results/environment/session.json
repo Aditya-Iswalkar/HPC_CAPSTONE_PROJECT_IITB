@@ -1,0 +1,32 @@
+{
+  "run_id": "20261203T195448578812Z",
+  "timestamp_utc": "2026-12-03T19:54:48.981742+00:00",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python_version": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "python_executable": "/home/nash/projects/HPC_CAPSTONE/OpenMP_MatMul/.venv/bin/python",
+  "logical_cpu_count": 14,
+  "process_cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "openmp_environment": {
+    "OMP_NUM_THREADS": null,
+    "OMP_DYNAMIC": null,
+    "OMP_THREAD_LIMIT": null,
+    "OMP_PROC_BIND": null,
+    "OMP_PLACES": null
+  },
+  "openmp_macro": "#define _OPENMP 201511"
+}

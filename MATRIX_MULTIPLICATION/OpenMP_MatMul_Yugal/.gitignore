@@ -1,0 +1,37 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Compiled output
+build/
+*.o
+*.obj
+*.exe
+
+# Local environment variables
+.env
+.env.*
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files and local backups
+*.tmp
+*.swp
+local_backups/
+
+# Export archives
+*.zip
+
+# Private assessment documents
+/docs/
+/reports/
+/latex/
+# Personal documentation and assessment artifacts
+/report/
+/documentation_output/
+OpenMP_MatMul_Complete_Reference.*
+OpenMP_MatMul_Report.pdf

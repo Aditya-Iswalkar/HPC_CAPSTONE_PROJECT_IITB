@@ -1,0 +1,7 @@
+implementation,n,threads,requested_threads,tile,trial,scope,seconds,gflops,max_abs_error,execution_order
+seq_ijk,32,1,4,0,0,compute_with_zero,1.140800000000e-05,5.744740532959e+00,0.000000000000e+00,0
+omp_ijk,32,4,4,0,0,compute_with_zero,5.401000000000e-06,1.213404925014e+01,0.000000000000e+00,1
+seq_ikj,32,1,4,0,0,compute_with_zero,7.037000000000e-06,9.313059542419e+00,0.000000000000e+00,2
+omp_ikj,32,4,4,0,0,compute_with_zero,3.114000000000e-06,2.104560051381e+01,0.000000000000e+00,3
+blocked_seq,32,1,4,64,0,compute_with_zero,3.857000000000e-06,1.699144412756e+01,0.000000000000e+00,4
+blocked_omp,32,4,4,64,0,compute_with_zero,4.052000000000e-06,1.617374136229e+01,0.000000000000e+00,5

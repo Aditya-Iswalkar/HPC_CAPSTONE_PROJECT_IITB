@@ -1,0 +1,6 @@
+# Google Colab already ships torch/torchvision with CUDA.
+# Do NOT reinstall torch on Colab. These are the extra packages used here.
+pandas
+matplotlib
+numpy
+tqdm

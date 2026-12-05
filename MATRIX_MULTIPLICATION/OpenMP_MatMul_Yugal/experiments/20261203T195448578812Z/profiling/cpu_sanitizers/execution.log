@@ -1,0 +1,30 @@
+Command: /home/nash/projects/HPC_CAPSTONE/OpenMP_MatMul/build/matmul_openmp_sanitized 33 4 16 1 /home/nash/projects/HPC_CAPSTONE/OpenMP_MatMul/experiments/20261203T195448578812Z/profiling/cpu_sanitizers/diagnostic_only_n33.csv all forward
+
+Matrix dimension: 33
+Requested threads: 4
+Observed parallel team: 4
+Tile: 16
+Measured repetitions: 1
+Selection: all
+Order: forward
+OpenMP macro: 201511
+Calculating double-precision reference outside benchmark timers...
+seq_ijk: warmup correctness PASS
+seq_ijk: all measured trials PASS
+  Mean time: 0.000137829 seconds
+omp_ijk: warmup correctness PASS
+omp_ijk: all measured trials PASS
+  Mean time: 7.4672e-05 seconds
+seq_ikj: warmup correctness PASS
+seq_ikj: all measured trials PASS
+  Mean time: 0.000158107 seconds
+omp_ikj: warmup correctness PASS
+omp_ikj: all measured trials PASS
+  Mean time: 5.7538e-05 seconds
+blocked_seq: warmup correctness PASS
+blocked_seq: all measured trials PASS
+  Mean time: 0.000440557 seconds
+blocked_omp: warmup correctness PASS
+blocked_omp: all measured trials PASS
+  Mean time: 0.000143732 seconds
+Results saved to: /home/nash/projects/HPC_CAPSTONE/OpenMP_MatMul/experiments/20261203T195448578812Z/profiling/cpu_sanitizers/diagnostic_only_n33.csv

@@ -1,0 +1,7 @@
+{
+  "OMP_NUM_THREADS": "4",
+  "OMP_DYNAMIC": "FALSE",
+  "OMP_PROC_BIND": "FALSE",
+  "ASAN_OPTIONS": "halt_on_error=1",
+  "UBSAN_OPTIONS": "halt_on_error=1:print_stacktrace=1"
+}

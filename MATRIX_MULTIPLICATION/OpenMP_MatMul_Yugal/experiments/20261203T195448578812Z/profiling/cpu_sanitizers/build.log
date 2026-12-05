@@ -1,0 +1,2 @@
+Command: g++ -O1 -g -std=c++17 -fopenmp -fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer code/matmul_openmp.cpp -o /home/nash/projects/HPC_CAPSTONE/OpenMP_MatMul/build/matmul_openmp_sanitized
+

@@ -1,0 +1,22 @@
+{
+  "sizes": [
+    512,
+    1024,
+    2048
+  ],
+  "threads": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "tile": 32,
+  "measured_repetitions": 10,
+  "warmups_per_implementation": 1,
+  "order": "forward",
+  "scope": "compute_with_zero",
+  "openmp_environment": {
+    "OMP_DYNAMIC": "FALSE",
+    "OMP_PROC_BIND": "FALSE"
+  }
+}

@@ -1,0 +1,30 @@
+Command: /home/nash/projects/HPC_CAPSTONE/OpenMP_MatMul/build/matmul_openmp 15 1 32 1 /home/nash/projects/HPC_CAPSTONE/OpenMP_MatMul/experiments/20261203T195448578812Z/results/raw/boundary/n15_threads1_tile32.csv all forward
+
+Matrix dimension: 15
+Requested threads: 1
+Observed parallel team: 1
+Tile: 32
+Measured repetitions: 1
+Selection: all
+Order: forward
+OpenMP macro: 201511
+Calculating double-precision reference outside benchmark timers...
+seq_ijk: warmup correctness PASS
+seq_ijk: all measured trials PASS
+  Mean time: 1.609e-06 seconds
+omp_ijk: warmup correctness PASS
+omp_ijk: all measured trials PASS
+  Mean time: 1.613e-06 seconds
+seq_ikj: warmup correctness PASS
+seq_ikj: all measured trials PASS
+  Mean time: 9.25e-07 seconds
+omp_ikj: warmup correctness PASS
+omp_ikj: all measured trials PASS
+  Mean time: 1.162e-06 seconds
+blocked_seq: warmup correctness PASS
+blocked_seq: all measured trials PASS
+  Mean time: 1.003e-06 seconds
+blocked_omp: warmup correctness PASS
+blocked_omp: all measured trials PASS
+  Mean time: 1.273e-06 seconds
+Results saved to: /home/nash/projects/HPC_CAPSTONE/OpenMP_MatMul/experiments/20261203T195448578812Z/results/raw/boundary/n15_threads1_tile32.csv

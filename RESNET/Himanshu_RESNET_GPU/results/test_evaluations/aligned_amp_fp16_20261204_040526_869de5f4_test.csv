@@ -1,0 +1,2 @@
+run_id,experiment,precision,device,gpu_name,checkpoint_file,best_epoch,best_val_loss,best_val_acc_pct,test_loss,test_acc_pct,test_correct,test_images,test_eval_time_s,test_throughput_img_s,test_loss_finite,eval_autocast_dtype,timestamp
+aligned_amp_fp16_20261204_040526_869de5f4,B_GPU_AMP_FP16,AMP_FP16,cuda,Tesla T4,aligned_amp_fp16_20261204_040526_869de5f4_best.pth,6,0.6139174816131592,78.62,0.6300449774742127,78.5,7850,10000,3.231621754999651,3094.421549962947,True,torch.float16,2026-12-04T04:08:50

@@ -1,0 +1,16 @@
+2026-12-04 03:56:37 | Run aligned_fp32_20261204_035629_a17a549e | A_GPU_FP32 | device cuda (Tesla T4) | torch 2.14.1+cu130 CUDA 13.0
+2026-12-04 03:56:37 | Split 45000/5000/10000 | train sha256 638ea89a3bb3 | params 11,173,962 | batch 128 | workers 2 | pin True | non_blocking True | persistent False
+2026-12-04 03:56:37 | Precision FP32 | autocast False None | GradScaler False | warm-up 20 steps, 5.7s, untimed, weights restored: True
+2026-12-04 03:57:10 | Epoch  1/10 | train   31.16s ( 1444.0 img/s) | loss 1.8716 acc  34.28% | val loss 1.4406 acc  47.16% | peak alloc    746 MB reserved   1010 MB | * best, checkpoint saved
+2026-12-04 03:57:43 | Epoch  2/10 | train   32.10s ( 1402.0 img/s) | loss 1.2322 acc  55.05% | val loss 1.1884 acc  58.86% | peak alloc    748 MB reserved   1010 MB | * best, checkpoint saved
+2026-12-04 03:58:18 | Epoch  3/10 | train   32.78s ( 1372.7 img/s) | loss 0.9076 acc  67.95% | val loss 0.9293 acc  66.56% | peak alloc    748 MB reserved   1010 MB | * best, checkpoint saved
+2026-12-04 03:58:53 | Epoch  4/10 | train   33.92s ( 1326.6 img/s) | loss 0.7006 acc  75.52% | val loss 0.7431 acc  73.90% | peak alloc    748 MB reserved   1010 MB | * best, checkpoint saved
+2026-12-04 03:59:28 | Epoch  5/10 | train   33.76s ( 1333.1 img/s) | loss 0.5544 acc  80.68% | val loss 0.7494 acc  74.88% | peak alloc    748 MB reserved   1010 MB
+2026-12-04 04:00:04 | Epoch  6/10 | train   33.78s ( 1332.2 img/s) | loss 0.4671 acc  83.75% | val loss 0.6677 acc  76.96% | peak alloc    748 MB reserved   1010 MB | * best, checkpoint saved
+2026-12-04 04:00:39 | Epoch  7/10 | train   33.78s ( 1332.3 img/s) | loss 0.4046 acc  85.94% | val loss 0.6081 acc  79.10% | peak alloc    748 MB reserved   1010 MB | * best, checkpoint saved
+2026-12-04 04:01:14 | Epoch  8/10 | train   33.74s ( 1333.9 img/s) | loss 0.3448 acc  88.08% | val loss 0.6464 acc  79.14% | peak alloc    748 MB reserved   1010 MB
+2026-12-04 04:01:49 | Epoch  9/10 | train   33.74s ( 1333.8 img/s) | loss 0.3164 acc  88.97% | val loss 0.6863 acc  78.20% | peak alloc    748 MB reserved   1010 MB
+2026-12-04 04:02:24 | Epoch 10/10 | train   33.73s ( 1334.2 img/s) | loss 0.2893 acc  89.86% | val loss 0.6302 acc  79.28% | peak alloc    748 MB reserved   1010 MB
+2026-12-04 04:02:27 | Best epoch 7 | val loss 0.608136 | val acc 79.10%
+2026-12-04 04:02:27 | TEST (once, best checkpoint) | loss 0.618501 | acc 79.50% | 7950/10000 | 2.33s | 4284.8 img/s
+2026-12-04 04:02:27 | Total training time 332.5s | outputs: ../results/aligned_cpu_comparison/training_logs/aligned_fp32_20261204_035629_a17a549e_epochs.csv, ../results/aligned_cpu_comparison/test_evaluations/aligned_fp32_20261204_035629_a17a549e_test.csv, ../results/aligned_cpu_comparison/checkpoints/aligned_fp32_20261204_035629_a17a549e_best.pth, ../results/aligned_cpu_comparison/configs/aligned_fp32_20261204_035629_a17a549e_config.json

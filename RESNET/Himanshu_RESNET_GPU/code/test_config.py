@@ -1,0 +1,15 @@
+import config
+
+print("Model:", config.MODEL_NAME)
+print("Device:", config.DEVICE)
+print("Batch size:", config.BATCH_SIZE)
+print("Epochs:", config.EPOCHS)
+print("Learning rate:", config.LEARNING_RATE)
+print("Momentum:", config.MOMENTUM)
+print("Weight decay:", config.WEIGHT_DECAY)
+print("Random seed:", config.RANDOM_SEED)
+print("Precisions:", config.PRECISIONS)
+print("Optional precisions:", config.OPTIONAL_PRECISIONS)
+print("Data-loader workers:", config.NUM_WORKERS, "| pin_memory:", config.PIN_MEMORY)
+print("Warm-up steps:", config.WARMUP_STEPS)
+print("Status:", config.CONFIGURATION_STATUS)

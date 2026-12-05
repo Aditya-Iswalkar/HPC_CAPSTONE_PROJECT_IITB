@@ -1,0 +1,5 @@
+Requested threads: 4
+Actual threads: 4
+Parallel sum: 50005000
+Expected sum: 50005000
+OpenMP execution check PASS.

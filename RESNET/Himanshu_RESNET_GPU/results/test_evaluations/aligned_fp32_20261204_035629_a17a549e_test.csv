@@ -1,0 +1,2 @@
+run_id,experiment,precision,device,gpu_name,checkpoint_file,best_epoch,best_val_loss,best_val_acc_pct,test_loss,test_acc_pct,test_correct,test_images,test_eval_time_s,test_throughput_img_s,test_loss_finite,eval_autocast_dtype,timestamp
+aligned_fp32_20261204_035629_a17a549e,A_GPU_FP32,FP32,cuda,Tesla T4,aligned_fp32_20261204_035629_a17a549e_best.pth,7,0.6081363735198975,79.1,0.6185014618873597,79.5,7950,10000,2.3338280349998968,4284.805842603756,True,none (FP32),2026-12-04T04:02:27
